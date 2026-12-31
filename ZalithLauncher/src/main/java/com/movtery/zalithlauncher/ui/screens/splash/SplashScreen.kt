@@ -133,7 +133,7 @@ private fun LoadingScreen(
     ) { isVisible ->
         val ctx = rememberAnimatedContext(isVisible = isVisible)
 
-        EmptyLoadingScreen(
+        com.movtery.zalithlauncher.ui.screens.content.CosmicLoading(
             modifier = Modifier.animated(ctx, from = AnimatedDirection.Bottom)
         )
     }

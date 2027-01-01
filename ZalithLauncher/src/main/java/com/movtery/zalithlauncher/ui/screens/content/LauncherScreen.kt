@@ -148,8 +148,9 @@ fun LauncherScreen(
             )
         }
         CosmicHome(
-            versionName = version?.getVersionName() ?: "Version install karein",
-            userName = account?.username ?: "Account add karein",
+            versionName = version?.getVersionName() ?: "Select version",
+            userName = account?.username ?: "Add account",
+            onDownload = { backStackViewModel.navigateToDownload() },
             onPlay = { if (version == null) toVersions() else onLaunchGame(null) },
             onVersions = { toVersions() },
             onAccount = {
